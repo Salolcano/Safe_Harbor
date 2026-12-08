@@ -1,0 +1,35 @@
+[
+  {
+    "id": "reporting",
+    "title": "Reporting channel",
+    "description": "How researchers reach the security team.",
+    "requirements": [
+      "Publishes a security.txt file with a contact",
+      "Names a channel for reporting vulnerabilities",
+      "States what a report should include",
+      "States how quickly a report is acknowledged"
+    ]
+  },
+  {
+    "id": "terms",
+    "title": "Researcher terms",
+    "description": "What good-faith researchers are allowed to do.",
+    "requirements": [
+      "States which systems are in scope and out of scope",
+      "Gives a safe harbor promise for good-faith research",
+      "Lists prohibited testing methods",
+      "States the expected timeline for fixing and disclosure"
+    ]
+  },
+  {
+    "id": "incidents",
+    "title": "Incident transparency",
+    "description": "How users learn about security problems.",
+    "requirements": [
+      "Publishes a page of security advisories",
+      "States how affected users are notified of an incident",
+      "States the timeframe for notifying users",
+      "Names a contact for questions about incidents"
+    ]
+  }
+]
